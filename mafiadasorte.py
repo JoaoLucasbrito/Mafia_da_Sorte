@@ -1,4 +1,4 @@
-
+import random
 
 # Variavél que recebe uma lista vazia para guardar o historico.
 historico = []
