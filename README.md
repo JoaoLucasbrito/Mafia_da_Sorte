@@ -14,14 +14,22 @@ Desenvolver um jogo utilizando os fundamentos da programação Python, colocando
 
 ## ⚙️ Funcionalidades:
 
-- Geração automática de cartela 5x5.
-- Sorteio aleatório de números de 1 a 75.
-- Não permite números repetidos nos sorteios.
-- Marcação automática dos números sorteados.
-- Espaço central livre na cartela.
-- Verificação de linhas, colunas e diagonais.
-- Identificação automática do vencedor.
-- Exibição da quantidade de números sorteados.
+- Apresentar um menu de opções.
+- Gerar automaticamente uma cartela de Bingo 5x5.
+- Possuir espaço central livre (FREE).
+- Sortear números aleatórios entre 1 e 75.
+- Sortear um número por rodada.
+- Impedir a repetição de números já sorteados.
+- Exibir o número sorteado a cada rodada.
+- Armazenar e exibir o histórico de números sorteados.
+- Realizar marcação automática dos números sorteados na cartela.
+- Informar a quantidade de números sorteados e restantes.
+- Verificar linhas, colunas e diagonais vencedoras.
+- Identificar automaticamente quando houver um vencedor.
+- Permitir iniciar uma nova partida, limpando o histórico anterior.
+- Permitir encerrar o programa.
+
+
 
 ## 🛠️ Tecnologias utilizadas
 
